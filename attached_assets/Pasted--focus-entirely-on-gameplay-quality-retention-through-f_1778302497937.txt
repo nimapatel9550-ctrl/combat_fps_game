@@ -1,0 +1,532 @@
+ focus entirely on:
+
+
+gameplay quality
+
+
+retention through fun
+
+
+performance
+
+
+polish
+
+
+stability
+
+
+community growth
+
+
+replayability
+
+
+Act as:
+
+
+senior FPS designer
+
+
+multiplayer netcode engineer
+
+
+browser game optimization expert
+
+
+live-service indie consultant
+
+
+UX designer
+
+
+Analyze my game like a real public release.
+For every section:
+
+
+Explain what players expect
+
+
+Explain what is missing
+
+
+Give practical implementation ideas
+
+
+Prioritize:
+
+
+MUST HAVE before launch
+
+
+SHOULD HAVE soon
+
+
+LATER improvements
+
+
+
+
+Mention common mistakes
+
+
+Give low-budget solo-dev-friendly solutions
+
+
+
+AUDIT THESE SYSTEMS
+CORE GAMEPLAY
+Analyze:
+
+
+gun feel
+
+
+recoil
+
+
+weapon balance
+
+
+hit feedback
+
+
+hitmarkers
+
+
+headshots
+
+
+movement smoothness
+
+
+sprinting
+
+
+crouching
+
+
+jumping
+
+
+bunny hopping
+
+
+reload feel
+
+
+weapon switching
+
+
+ADS feel
+
+
+TTK (time to kill)
+
+
+spawn system
+
+
+map flow
+
+
+visibility
+
+
+sound design
+
+
+AI intelligence
+
+
+AI difficulty scaling
+
+
+Suggest ways to make combat feel more satisfying and addictive.
+
+MULTIPLAYER
+Analyze:
+
+
+lag compensation
+
+
+interpolation
+
+
+tick rate
+
+
+hit registration
+
+
+server authority
+
+
+reconnect system
+
+
+AFK detection
+
+
+ragequit handling
+
+
+room codes
+
+
+party systems
+
+
+matchmaking
+
+
+scoreboard clarity
+
+
+ping display
+
+
+region selection
+
+
+Explain the minimum viable multiplayer architecture for a solo dev browser FPS.
+
+RETENTION & REPLAYABILITY
+Suggest systems WITHOUT monetization:
+
+
+XP
+
+
+levels
+
+
+stat tracking
+
+
+medals
+
+
+achievements
+
+
+challenges
+
+
+unlockable gameplay features
+
+
+map rotation
+
+
+game modes
+
+
+progression
+
+
+seasonal stat resets
+
+
+ranked progression
+
+
+clan systems
+
+
+tournaments
+
+
+daily objectives
+
+
+Focus on making players come back because the game is fun.
+
+UI/UX
+Audit:
+
+
+menu readability
+
+
+HUD design
+
+
+visual hierarchy
+
+
+loading screens
+
+
+death screen
+
+
+kill feed
+
+
+minimap
+
+
+onboarding
+
+
+settings menu
+
+
+keybind remapping
+
+
+sensitivity sliders
+
+
+audio settings
+
+
+fullscreen support
+
+
+browser compatibility
+
+
+accessibility
+
+
+Give specific suggestions for improving the current neon-green UI style while keeping its identity.
+
+PERFORMANCE & OPTIMIZATION
+Analyze:
+
+
+WebGL optimization
+
+
+FPS stability
+
+
+draw calls
+
+
+memory usage
+
+
+asset compression
+
+
+texture optimization
+
+
+browser compatibility
+
+
+mobile limitations
+
+
+network optimization
+
+
+CPU bottlenecks
+
+
+shader complexity
+
+
+Prioritize optimizations most important before launch.
+
+SECURITY & MODERATION
+Analyze:
+
+
+anti-cheat basics
+
+
+speed hacks
+
+
+aimbots
+
+
+stat spoofing
+
+
+leaderboard protection
+
+
+profanity filtering
+
+
+toxic usernames
+
+
+spam prevention
+
+
+report systems
+
+
+backend validation
+
+
+Suggest lightweight but effective protections for an indie browser FPS.
+
+LAUNCH PREPARATION
+Create:
+
+
+launch checklist
+
+
+stress test checklist
+
+
+bug priority system
+
+
+crash reporting setup
+
+
+analytics events to track
+
+
+server monitoring checklist
+
+
+emergency rollback plan
+
+
+community Discord setup
+
+
+player feedback loop
+
+
+
+END RESULT
+At the end provide:
+
+
+Minimum Viable Public Launch checklist
+
+
+30-day roadmap
+
+
+90-day roadmap
+
+
+Top 10 features most likely to retain players
+
+
+Top 10 reasons indie browser FPS games fail
+
+
+Brutally honest review of my current game based on the screenshots
+
+
+What should be fixed BEFORE launch no matter what
+
+
+What can wait until after launch
+
+
+Be brutally realistic and prioritize features for a solo developer with limited time and budget.
+
+From your screenshots specifically, the “launch tomorrow” essentials are probably:
+Absolute Must-Haves
+
+
+Proper hitmarkers
+
+
+Kill confirmation sound
+
+
+Death screen
+
+
+Respawn timer
+
+
+Ping indicator
+
+
+Settings menu
+
+
+Sensitivity slider
+
+
+Fullscreen button
+
+
+Username profanity filter
+
+
+Match end screen
+
+
+Better scoreboard
+
+
+Spawn protection
+
+
+Anti-spawn-camping logic
+
+
+FPS limiter
+
+
+Basic anti-cheat validation
+
+
+Huge Quality Boosts
+
+
+Slide movement
+
+
+Kill feed
+
+
+Floating damage indicators
+
+
+Better reload animations
+
+
+Weapon inspect
+
+
+Footstep sounds
+
+
+Directional hit indicators
+
+
+Dynamic announcer (“DOUBLE KILL”, etc.)
+
+
+Better skybox/lighting
+
+
+Biggest Risk Right Now
+The gameplay looks clean, but it could feel “empty” after 15–20 minutes unless:
+
+
+progression exists
+
+
+matches feel rewarding
+
+
+combat feedback is punchy
+
+
+movement feels addictive
+
+
+maps create memorable fights
+
+
+That’s usually what decides whether browser FPS players stay or leave.
